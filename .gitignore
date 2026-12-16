@@ -1,0 +1,16 @@
+*.keystore
+*.jks
+*.bak
+*.bak-*
+assets-backup/
+vo-preview/
+browser_downloads/
+__pycache__/
+*.idsig
+apk/manual/build/
+node_modules/
+media-generation-*
+preview-*
+qc-tmp/
+sprite-raw/
+.DS_Store
